@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter I Never Asked You To Write ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffd6e7, #fff0f5);
+    color: #4a1c2b;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.8);
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: fade 1s;
+}
+
+h1 {
+    color: #c2185b;
+}
+
+button {
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #880e4f;
+}
+
+textarea {
+    width: 90%;
+    height: 100px;
+    border-radius: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.page {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+@keyframes fade {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+.heart {
+    font-size: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="page active" id="page0">
+<div class="heart">❤️</div>
+<h1>For My Favorite Person</h1>
+
+<p>
+Hi, my love.<br><br>
+If you're reading this, it means you decided to spend a little time with my heart today.<br><br>
+
+This isn't a test. There are no right or wrong answers.<br>
+I don't want perfect words. I just want your words.
+<br><br>
+So today... I am inviting you into a small journey.
+</p>
+
+<button onclick="nextPage()">Begin Our Journey ❤️</button>
+</div>
+
+
+<div class="page" id="page1">
+<h2>Question 1 🌙</h2>
+<p>Whenever the thought comes into your mind:<br>
+"I have a girlfriend."<br><br>
+What's the very first feeling that appears in your heart?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page2">
+<h2>Question 2 💖</h2>
+<p>If someone asked:<br>
+"Who is she?"<br><br>
+Not my name... but who am I in your life?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page3">
+<h2>Question 3 🌸</h2>
+<p>When do you feel the closest to me?<br>
+What's that one little thing I do that makes your heart smile?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page4">
+<h2>Question 4 🌷</h2>
+<p>Has there ever been something I did that hurt you but you chose not to tell me? Why?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page5">
+<h2>Question 5 🌼</h2>
+<p>What's one thing you've always wanted me to understand?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page6">
+<h2>Question 6 🌍</h2>
+<p>Do you still believe I'm the person you want beside you? Tell me why.</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page7">
+<h2>Question 7 🌙</h2>
+<p>When you imagine your future... where do you see me?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page8">
+<h2>Question 8 💕</h2>
+<p>Five years from now, what kind of relationship do you dream we'll have?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page9">
+<h2>Question 9 💌</h2>
+<p>If you could change one thing about our relationship, what would it be?</p>
+<textarea></textarea>
+<br>
+<button onclick="nextPage()">Next</button>
+</div>
+
+
+<div class="page" id="page10">
+<h2>Final Letter ❤️</h2>
+<p>
+Write everything you have never told me before.
+If nobody interrupted you, what would you say to me?
+</p>
+
+<textarea></textarea>
+<br>
+<button onclick="finish()">Finish ❤️</button>
+</div>
+
+
+<div class="page" id="page11">
+<h1>Thank You My Love ❤️</h1>
+
+<p>
+Thank you for loving me.<br>
+Thank you for staying.<br>
+Thank you for choosing me every day.<br><br>
+
+No matter where life takes us...<br>
+I hope one day we look back at this little website and smile and say:<br><br>
+
+<b>"We really made it." ❤️</b>
+</p>
+
+</div>
+
+
+</div>
+</div>
+
+
+<script>
+
+let current = 0;
+
+function nextPage(){
+    document.getElementById("page"+current).classList.remove("active");
+    current++;
+    document.getElementById("page"+current).classList.add("active");
+}
+
+function finish(){
+    document.getElementById("page"+current).classList.remove("active");
+    current=11;
+    document.getElementById("page"+current).classList.add("active");
+}
+
+</script>
+
+</body>
+</html>
